@@ -23,6 +23,28 @@ TalentMatch AI is a beginner-friendly, 100% local, open-source web application b
 
 ---
 
+## Application Screenshots
+
+Explore the TalentMatch AI interface and its analysis features below.
+
+### 1. Home Dashboard
+
+![TalentMatch AI Home Dashboard](screenshots/home.png)
+
+### 2. Resume Analyzer
+
+![TalentMatch AI Resume Analyzer](screenshots/resume-analyzer.png)
+
+### 3. Resume Analysis Results
+
+![TalentMatch AI Analysis Results](screenshots/analysis-results.png)
+
+### 4. Skill Gap Analysis
+
+![TalentMatch AI Skill Gap Analysis](screenshots/skill-gap.png)
+
+---
+
 ## Project Structure
 
 ```text
@@ -34,45 +56,65 @@ TalentMatch-AI/
 │
 ├── modules/
 │   ├── __init__.py
-│   ├── pdf_reader.py           # PDF validation and text extraction (pypdf)
-│   ├── text_preprocessing.py   # Text cleaning and NLP preprocessing
-│   ├── skill_extractor.py      # Skill dictionary & resume profile extraction
-│   ├── job_matcher.py          # TF-IDF similarity, skill gap & recommendations
-│   └── report_generator.py     # PDF & CSV report generation
+│   ├── pdf_reader.py            # PDF validation and text extraction (pypdf)
+│   ├── text_preprocessing.py    # Text cleaning and NLP preprocessing
+│   ├── skill_extractor.py       # Skill dictionary & resume profile extraction
+│   ├── job_matcher.py           # TF-IDF similarity, skill gap & recommendations
+│   └── report_generator.py      # PDF & CSV report generation
 │
 ├── data/
-│   ├── sample_jobs.txt         # Fictional sample job descriptions
-│   └── sample_resume.pdf       # Fictional sample resume (Alex Rivera)
+│   ├── sample_jobs.txt          # Fictional sample job descriptions
+│   └── sample_resume.pdf        # Fictional sample resume (Alex Rivera)
 │
 ├── assets/
-│   └── style.css               # Custom dashboard styling
+│   └── style.css                # Custom dashboard styling
 │
-└── reports/                    # Folder for locally saved analysis reports
+├── reports/                     # Folder for locally saved analysis reports
+│
+└── screenshots/
+    ├── home.png
+    ├── resume-analyzer.png
+    ├── analysis-results.png
+    └── skill-gap.png
 ```
 
 ---
 
 ## Setup & Run Instructions (Windows / PowerShell)
 
-Keep your virtual environment **outside** the `TalentMatch-AI` folder so it stays separate from your source code and is never uploaded to GitHub:
+Keep your virtual environment **outside** the `TalentMatch-AI` folder so it stays separate from your source code and is never uploaded to GitHub.
 
-1. **Create and activate a virtual environment (outside the project folder):**
-   ```powershell
-   python -m venv ..\talentmatch-venv
-   ..\talentmatch-venv\Scripts\Activate.ps1
-   ```
+### 1. Clone the repository
 
-2. **Install dependencies:**
-   ```powershell
-   pip install -r requirements.txt
-   ```
+```bash
+git clone https://github.com/mahithagogireddy-25/TalentMatch-AI.git
+cd TalentMatch-AI
+```
 
-3. **Run the Streamlit application:**
-   ```powershell
-   streamlit run app.py
-   ```
+### 2. Create and activate a virtual environment
 
-4. Open the local URL shown in your terminal (typically `http://localhost:8501`).
+```powershell
+python -m venv ..\talentmatch-venv
+..\talentmatch-venv\Scripts\Activate.ps1
+```
+
+### 3. Install dependencies
+
+```powershell
+pip install -r requirements.txt
+```
+
+### 4. Run the Streamlit application
+
+```powershell
+streamlit run app.py
+```
+
+### 5. Open the application
+
+Open the local URL shown in your terminal, typically:
+
+`http://localhost:8501`
 
 ---
 
@@ -85,3 +127,32 @@ Open `modules/skill_extractor.py` and add an entry to `SKILL_CATALOG` under the 
 ```
 
 Save the file and rerun the app—your new skill will automatically be recognized in resumes, job descriptions, charts, and reports.
+
+---
+
+## Future Enhancements
+
+- Advanced semantic similarity using Sentence Transformers.
+- Support for additional resume formats.
+- Improved skill extraction.
+- Resume improvement suggestions.
+- User authentication and analysis history.
+- Deployment as a publicly accessible web application.
+
+---
+
+## Author
+
+**Mahitha Gogireddy**
+
+B.Tech – Artificial Intelligence and Data Science
+
+GitHub: [mahithagogireddy-25](https://github.com/mahithagogireddy-25)
+
+LinkedIn: [Mahitha Gogireddy](https://www.linkedin.com/in/mahitha-gogireddy-bb5119359/)
+
+---
+
+## Disclaimer
+
+TalentMatch AI is an informational resume analysis tool. Its similarity and skill coverage scores are indicators for guidance and do not represent hiring probabilities or automated employment decisions.
