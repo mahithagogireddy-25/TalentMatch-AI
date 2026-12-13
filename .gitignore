@@ -1,0 +1,22 @@
+# Virtual environments (keep venv separate from source code)
+venv/
+.venv/
+env/
+ENV/
+talentmatch-venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Generated local reports
+reports/*.pdf
+reports/*.csv
+!reports/.gitkeep
+
+# IDE & OS files
+.vscode/
+.DS_Store
+Thumbs.db

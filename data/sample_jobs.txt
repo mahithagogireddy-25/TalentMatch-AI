@@ -1,0 +1,48 @@
+=== Junior Data Scientist ===
+Role: Junior Data Scientist
+Location: Hybrid / Remote
+
+About the Role:
+We are looking for a motivated Junior Data Scientist to join our analytics and AI team. You will clean datasets, build predictive models, evaluate experiments, and communicate findings clearly to stakeholders.
+
+Required Skills & Qualifications:
+- Strong proficiency in Python for data analysis and scripting.
+- Experience with Pandas, NumPy, and Scikit-learn for data preprocessing and Machine Learning.
+- Solid understanding of SQL for querying relational databases.
+- Familiarity with Deep Learning frameworks such as TensorFlow or PyTorch is a plus.
+- Experience creating charts or dashboards using Plotly, Power BI, or Tableau.
+- Knowledge of Git and GitHub for collaborative version control.
+- Strong Communication and Problem Solving skills to present insights clearly.
+
+Preferred Experience:
+- Bachelor's degree in Computer Science, Data Science, or a related field.
+- Academic or personal projects involving Natural Language Processing or predictive modeling.
+
+=== Python & Streamlit Application Developer ===
+Role: Python & Streamlit Application Developer
+Location: Remote
+
+About the Role:
+Join our product engineering group to build interactive data applications and backend services in Python.
+
+Required Skills & Qualifications:
+- Proficiency in Python, Git, and GitHub.
+- Experience building web apps or internal dashboards using Streamlit, Flask, or Django.
+- Knowledge of HTML, CSS, and JavaScript (React experience is a bonus).
+- Ability to work with SQL databases such as PostgreSQL or SQLite.
+- Familiarity with Pandas and Plotly for data handling and interactive visualizations.
+- Good Communication and Teamwork skills in an agile environment.
+
+=== Junior Data Analyst ===
+Role: Junior Data Analyst
+Location: On-site / Hybrid
+
+About the Role:
+We are seeking an entry-level Data Analyst to transform business data into clear reports and dashboards.
+
+Required Skills & Qualifications:
+- Proficiency in SQL and Microsoft Excel for data extraction and reporting.
+- Experience building interactive dashboards in Power BI or Tableau.
+- Working knowledge of Python and Pandas for automating data cleaning tasks.
+- Strong Data Analysis, Communication, and Problem Solving abilities.
+- Familiarity with Git or GitHub for tracking analysis scripts is helpful.

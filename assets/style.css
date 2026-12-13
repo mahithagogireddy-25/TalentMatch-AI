@@ -1,0 +1,189 @@
+/* TalentMatch AI - Modern SaaS Dashboard Styles */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+html, body, [class*="css"] {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.main .block-container {
+    padding-top: 1.5rem;
+    padding-bottom: 3rem;
+    max-width: 1200px;
+}
+
+/* Hero Banner */
+.hero-card {
+    background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 55%, #2563eb 100%);
+    color: #ffffff;
+    padding: 2.5rem 2.25rem;
+    border-radius: 18px;
+    box-shadow: 0 14px 35px rgba(30, 58, 138, 0.22);
+    margin-bottom: 1.75rem;
+}
+
+.hero-badge {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.16);
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    color: #e0f2fe;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    padding: 0.3rem 0.75rem;
+    border-radius: 999px;
+    margin-bottom: 0.85rem;
+}
+
+.hero-title {
+    font-size: 2.35rem;
+    font-weight: 800;
+    margin: 0 0 0.45rem 0;
+    line-height: 1.15;
+    color: #ffffff;
+}
+
+.hero-tagline {
+    font-size: 1.12rem;
+    font-weight: 500;
+    color: #bfdbfe;
+    margin-bottom: 1rem;
+}
+
+.hero-desc {
+    font-size: 0.98rem;
+    line-height: 1.6;
+    color: #e2e8f0;
+    max-width: 780px;
+    margin-bottom: 0;
+}
+
+/* Feature & Dashboard Cards */
+.tm-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 1.35rem 1.4rem;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+    height: 100%;
+    margin-bottom: 1rem;
+}
+
+.tm-card-title {
+    font-size: 1.02rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 0.4rem;
+}
+
+.tm-card-body {
+    font-size: 0.9rem;
+    color: #475569;
+    line-height: 1.55;
+    margin: 0;
+}
+
+/* KPI Metric Cards */
+.kpi-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 1.2rem 1.3rem;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+    border-top: 4px solid #2563eb;
+}
+
+.kpi-card.green {
+    border-top-color: #10b981;
+}
+
+.kpi-card.indigo {
+    border-top-color: #4f46e5;
+}
+
+.kpi-label {
+    font-size: 0.82rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #64748b;
+    margin-bottom: 0.35rem;
+}
+
+.kpi-value {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #0f172a;
+    line-height: 1.1;
+}
+
+.kpi-subtext {
+    font-size: 0.82rem;
+    color: #64748b;
+    margin-top: 0.35rem;
+}
+
+/* Skill Badges */
+.badge-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin-top: 0.5rem;
+}
+
+.skill-badge {
+    display: inline-block;
+    padding: 0.32rem 0.72rem;
+    border-radius: 999px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.skill-match {
+    background-color: #ecfdf5;
+    color: #065f46;
+    border: 1px solid #a7f3d0;
+}
+
+.skill-missing {
+    background-color: #fef2f2;
+    color: #991b1b;
+    border: 1px solid #fecaca;
+}
+
+.skill-extra {
+    background-color: #eff6ff;
+    color: #1e40af;
+    border: 1px solid #bfdbfe;
+}
+
+.skill-neutral {
+    background-color: #f8fafc;
+    color: #334155;
+    border: 1px solid #cbd5e1;
+}
+
+/* Recommendation item */
+.rec-item {
+    background: #f8fafc;
+    border-left: 4px solid #2563eb;
+    padding: 0.8rem 1rem;
+    border-radius: 0 10px 10px 0;
+    margin-bottom: 0.65rem;
+    color: #1e293b;
+    font-size: 0.92rem;
+    line-height: 1.5;
+}
+
+/* Disclaimer Box */
+.disclaimer-box {
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    padding: 0.95rem 1.15rem;
+    font-size: 0.85rem;
+    color: #475569;
+    margin-top: 1rem;
+}
