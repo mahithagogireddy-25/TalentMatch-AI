@@ -29,21 +29,19 @@ Explore the TalentMatch AI interface and its analysis features below.
 
 ### 1. Home Dashboard
 
-![TalentMatch AI Home Dashboard](screenshots/home.png)
+![TalentMatch AI Home Dashboard](assets/screenshots/home.png)
 
 ### 2. Resume Analyzer
 
-![TalentMatch AI Resume Analyzer](screenshots/resume-analyzer.png)
+![TalentMatch AI Resume Analyzer](assets/screenshots/resume-analyzer.png)
 
 ### 3. Resume Analysis Results
 
-![TalentMatch AI Analysis Results](screenshots/analysis-results.png)
+![TalentMatch AI Analysis Results](assets/screenshots/analysis-results.png)
 
 ### 4. Skill Gap Analysis
 
-![TalentMatch AI Skill Gap Analysis](screenshots/skill-gap.png)
-
----
+![TalentMatch AI Skill Gap Analysis](assets/screenshots/skill-gap.png)
 
 ## Project Structure
 
