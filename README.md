@@ -150,6 +150,13 @@ GitHub: [mahithagogireddy-25](https://github.com/mahithagogireddy-25)
 LinkedIn: [Mahitha Gogireddy](https://www.linkedin.com/in/mahitha-gogireddy-bb5119359/)
 
 ---
+## 🚀 Live Demo
+
+Try the application here:
+
+https://talentmatch-ai-mahitha.streamlit.app/
+
+Explore the application and experience AI-powered resume and job matching.
 
 ## Disclaimer
 
